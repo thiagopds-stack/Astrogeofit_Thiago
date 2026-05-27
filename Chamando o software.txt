@@ -1,0 +1,7 @@
+python AstroGeoFit_tool.py --fit -p .\examples\33AM_3\configuration_file\configuration_33AM.yml
+
+python AstroGeoFit_tool.py --mcmc -p .\examples\33AM_3\configuration_file\configuration_33AM.yml
+
+python AstroGeoFit_tool.py --weights -p .\examples\33AM_3\configuration_file\configuration_33AM.yml
+
+python AstroGeoFit_tool.py --sig -p .\examples\33AM_3\configuration_file\configuration_33AM.yml
